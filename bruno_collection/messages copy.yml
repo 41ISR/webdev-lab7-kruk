@@ -1,0 +1,24 @@
+info:
+  name: messages copy
+  type: http
+  seq: 5
+
+http:
+  method: POST
+  url: http://localhost:3001/api/messages
+  headers:
+    - name: Authorization
+      value: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjQsInVzZXJuYW1lIjoiZmdoZnRoIiwiaWF0IjoxNzcxNDU0NTM3LCJleHAiOjE3NzE1NDA5Mzd9.I-fsVcBR7ZSlswYjtaShtocLrJR1O3rUHBQPxd8ZyyE
+  body:
+    type: json
+    data: |-
+      {
+        "content": "Текст сообщения (макс 500 символов)"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

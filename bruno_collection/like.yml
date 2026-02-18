@@ -1,0 +1,22 @@
+info:
+  name: like
+  type: http
+  seq: 7
+
+http:
+  method: POST
+  url: http://localhost:3001/api/messages/:id/like
+  headers:
+    - name: Authorization
+      value: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWQiOjQsInVzZXJuYW1lIjoiZmdoZnRoIiwiaWF0IjoxNzcxNDU0NTM3LCJleHAiOjE3NzE1NDA5Mzd9.I-fsVcBR7ZSlswYjtaShtocLrJR1O3rUHBQPxd8ZyyE
+  params:
+    - name: id
+      value: "4"
+      type: path
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

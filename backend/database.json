@@ -21,6 +21,32 @@
       "likedBy": [],
       "reportedBy": [],
       "createdAt": "2025-10-07T16:48:09.503Z"
+    },
+    {
+      "id": 3,
+      "content": "esfdsfsd",
+      "userId": 2,
+      "username": "ewfew121",
+      "likes": 0,
+      "reports": 0,
+      "likedBy": [],
+      "reportedBy": [],
+      "createdAt": "2026-02-18T22:20:17.321Z"
+    },
+    {
+      "id": 4,
+      "content": "Текст сообщения (макс 500 символов)",
+      "userId": 4,
+      "username": "fghfth",
+      "likes": 1,
+      "reports": 1,
+      "likedBy": [
+        4
+      ],
+      "reportedBy": [
+        4
+      ],
+      "createdAt": "2026-02-18T22:46:26.780Z"
     }
   ],
   "users": [
@@ -30,6 +56,27 @@
       "email": "pasha@example.com",
       "password": "$2b$10$h92e990XlgD1hreAWfLzKuWrwWgP9j8IWJRQPn72u3MJZTt3yLWRC",
       "createdAt": "2025-10-07T16:22:34.688Z"
+    },
+    {
+      "id": 2,
+      "username": "ewfew121",
+      "email": "isupov_kostya@bk.ru",
+      "password": "$2b$10$OL1FTGqBwJr/H74FAGG2iuG19ewELYrqLzid0ixYYpNgn5tQk6pL.",
+      "createdAt": "2026-02-18T22:20:13.901Z"
+    },
+    {
+      "id": 3,
+      "username": "string (min 3 символа)",
+      "email": "string (необязательно)",
+      "password": "$2b$10$maLgqcLTI07/kIZ.qKqHwu/0u2FKORjNf.ZJoM5KOPTvyHyA/6vEi",
+      "createdAt": "2026-02-18T22:41:21.254Z"
+    },
+    {
+      "id": 4,
+      "username": "fghfth",
+      "email": "string (необязательно)",
+      "password": "$2b$10$eDwICGMcHAeprDqxrHB0iu7K24ksiMsCs1xUPfUaB6zhLghUS4Qje",
+      "createdAt": "2026-02-18T22:42:03.215Z"
     }
   ]
 }
