@@ -1,0 +1,23 @@
+info:
+  name: register
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:3001/api/auth/register
+  body:
+    type: json
+    data: |-
+      {
+        "username": "fghfth",
+        "password": "fghfth",
+        "email": "string (необязательно)"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
